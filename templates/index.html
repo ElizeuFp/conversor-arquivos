@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Conversor de Arquivos - API Inteligente</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>🔄 Conversor Inteligente de Arquivos</h1>
+    <div class="subtitle">Converta imagens, extraia texto de PDFs e documentos Word — tudo em um só lugar</div>
+
+    <div class="cards-grid">
+        <!-- CARD IMAGEM -->
+        <div class="card">
+            <h2>🖼️ Imagem → JPG <span class="badge">PNG, BMP, etc</span></h2>
+            <div class="dropzone" id="dropzoneImg">
+                <div>📂 Arraste sua imagem aqui ou</div>
+                <label class="file-input-label">Selecionar arquivo
+                    <input type="file" id="imagemInput" accept="image/*">
+                </label>
+                <div id="previewImgArea" class="preview-area"></div>
+            </div>
+            <button id="btnConverterImg">Converter para JPG</button>
+            <div class="progress-bar" id="progressImgBar" style="display: none;"><div class="progress-fill"></div></div>
+            <div id="imagemResultado" class="resultado"></div>
+        </div>
+
+        <!-- CARD PDF -->
+        <div class="card">
+            <h2>📄 PDF → Texto <span class="badge">Extrair conteúdo</span></h2>
+            <div class="dropzone" id="dropzonePdf">
+                <div>📂 Arraste seu PDF ou</div>
+                <label class="file-input-label">Selecionar arquivo
+                    <input type="file" id="pdfInput" accept=".pdf">
+                </label>
+                <div id="previewPdfArea" class="preview-area"></div>
+            </div>
+            <button id="btnExtrairPdf">Extrair texto</button>
+            <div class="progress-bar" id="progressPdfBar" style="display: none;"><div class="progress-fill"></div></div>
+            <div id="pdfResultado" class="resultado"></div>
+        </div>
+
+        <!-- CARD DOCX -->
+        <div class="card">
+            <h2>📝 Word → Texto <span class="badge">.docx</span></h2>
+            <div class="dropzone" id="dropzoneDocx">
+                <div>📂 Arraste seu DOCX ou</div>
+                <label class="file-input-label">Selecionar arquivo
+                    <input type="file" id="docxInput" accept=".docx">
+                </label>
+                <div id="previewDocxArea" class="preview-area"></div>
+            </div>
+            <button id="btnExtrairDocx">Extrair texto</button>
+            <div class="progress-bar" id="progressDocxBar" style="display: none;"><div class="progress-fill"></div></div>
+            <div id="docxResultado" class="resultado"></div>
+        </div>
+    </div>
+    <footer>API local — Processamento rápido e privado. Nenhum dado é armazenado.</footer>
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
